@@ -28,7 +28,7 @@ Both operating systems have been successfully booted after installation.
 | 01 | [Ubuntu and Windows dual boot](01-dual-boot/README.md) | Completed |
 | 02 | [Ubuntu configuration](02-ubuntu-configuration/README.md) | Completed |
 | 03 | [Git and GitHub](03-git-and-github/README.md) | Completed |
-| 04 | [Docker and Docker Compose](04-docker-and-docker-compose/README.md) | Planned |
+| 04 | [Docker and Docker Compose](04-docker-and-docker-compose/README.md) | Completed |
 | 05 | [Development IDEs](05-development-ide/README.md) | Planned |
 | 06 | [.NET development](06-dotnet-development/README.md) | Planned |
 | 07 | [Java development](07-java-development/README.md) | Planned |
